@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">DRIFTURA</string>
+    <string name="enter_phone_title">Enter Phone Number</string>
+    <string name="enter_phone_subtitle">We will use this to identify you</string>
+    <string name="enter_phone_hint">10-digit mobile number</string>
+    <string name="continue_btn">Continue</string>
+    <string name="login_bg_desc">Login background image</string>
+    <string name="bg_welcome_desc">Welcome background image</string>
+
+    <string name="title_create_account">Create Account</string>
+    <string name="hint_full_name">Full Name</string>
+    <string name="hint_dob">Date of Birth (DD/MM/YYYY)</string>
+    <string name="btn_continue">Continue</string>
+    <string name="greeting_morning">Good Morning</string>
+    <string name="user_name_placeholder">User Name</string>
+    <string name="title_demo_monitoring">Demo Monitoring</string>
+    <string name="btn_use_demo_video">▶ Use Demo Video</string>
+    <string name="btn_pick_video">📂 Pick Video from Phone</string>
+    <string name="back">Back</string>
+    <string name="use_demo_video">▶ Use Demo Video</string>
+    <string name="pick_video">📂 Pick Video from Phone</string>
+    <string name="status_analyzing">Analyzing patient movement…</string>
+    <string name="movement_safe">Movement level: SAFE</string>
+    <string name="status_safe">Status: SAFE</string>
+    <string name="status_warning">Status: WARNING</string>
+    <string name="status_alert">Status: ALERT</string>
+    <string name="motion_safe">Patient resting normally</string>
+    <string name="motion_warning">Minor movement detected</string>
+    <string name="motion_alert">High movement! Possible fall/stroke</string>
+    <string name="analyzing">ANALYZING…</string>
+    <string name="ai_tracking_active">AI posture &amp; motion tracking active</string>
+    <string name="demo_monitoring">DEMO MONITORING</string>
+    <string name="status_monitoring">Status: Monitoring</string>
+    <string name="motion_analyzing">Patient movement is being analyzed</string>
+    <string name="ai_monitoring_active">AI Monitoring Active</string>
+
+
+
+</resources>

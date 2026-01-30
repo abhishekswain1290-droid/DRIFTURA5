@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "538134096148",
+    "project_id": "driftura-6cd64",
+    "storage_bucket": "driftura-6cd64.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:538134096148:android:c5605f00ef4d6e93ff3a01",
+        "android_client_info": {
+          "package_name": "com.example.driftura"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD8QeFoovLVI6cgbaJ1ha8xL33whzjpqt4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
